@@ -1,4 +1,13 @@
-Welcome to the System design  wiki!
+Start GanG
+
+
+Below is the topic converted in this github
+
+1. Data Structure and Algorithm 
+1. System Design and Database Design
+1. Leadership principle 
+1. Cloud computing ( AWS, GCP)
+
 
 
 https://www.udemy.com/course/system-design-interview-prep/ 
