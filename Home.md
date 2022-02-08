@@ -22,3 +22,11 @@ https://github.com/jdsutton/Technical-Interview-Megarepo
 
 https://github.com/ankurchavda/SparkLearning#spark-learning-guide  
 
+
+# Leadership principle
+
+
+https://github.com/jbdamask/Books/blob/master/the-amazon-way.md 
+https://github.com/danialgoodwin/dev/blob/master/a---level-up/amazon-interview-cheat-sheet.md 
+https://github.com/ElizaLo/Interview-Preparation 
+
