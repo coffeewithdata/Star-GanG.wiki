@@ -1,3 +1,7 @@
+
+
+[Normalized vs denormalized table ](https://miro.medium.com/max/1236/1*kTcdlLdvq6pZUpsjKpifOg.png)
+
 Normalized vs denormalized table
 
 Normalized table :
