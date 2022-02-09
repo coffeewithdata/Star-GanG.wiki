@@ -6,7 +6,7 @@ Below is the topic converted in this github
 1. Data Structure and Algorithm 
 1. System Design and Database Design
 1. Leadership principle 
-1. Cloud computing ( AWS, GCP)
+1. Cloud computing ( AWS, GCP) and Big Data
 
 
 
