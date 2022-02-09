@@ -32,6 +32,7 @@ https://github.com/danialgoodwin/dev/blob/master/a---level-up/amazon-interview-c
 https://github.com/ElizaLo/Interview-Preparation 
 
 [BD-PAAS Data Lake](https://docs.google.com/document/d/1p51WjfYTfsVkqsOoDu4qUHfZ9jqNlXyN/edit#  )
+
 [Data Lake Draft](https://docs.google.com/document/d/1D-k3nTvYTzfJVa5Vu2Hyj1ExgoMZN4UmVyDHdS778ss/edit#)
 
 # Cloud computing ( AWS, GCP) and Big Data
