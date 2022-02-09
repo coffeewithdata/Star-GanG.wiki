@@ -5,7 +5,7 @@ Below is the topic converted in this github
 
 1. Data Structure and Algorithm 
 1. System Design and Database Design
-1. Leadership principle 
+1. Leadership principle and project documents
 1. Cloud computing ( AWS, GCP) and Big Data
 
 
@@ -26,7 +26,7 @@ https://github.com/jdsutton/Technical-Interview-Megarepo
 https://github.com/ankurchavda/SparkLearning#spark-learning-guide  
 
 
-# Leadership principle
+# Leadership principle and project documents
 
 
 https://github.com/jbdamask/Books/blob/master/the-amazon-way.md 
