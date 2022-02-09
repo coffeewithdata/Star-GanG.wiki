@@ -16,6 +16,9 @@ https://www.udemy.com/course/system-design-interview-prep/
 
 https://github.com/Developer-Y/Scalable-Software-Architecture 
 
+
+
+
 https://github.com/Developer-Y/technical-interviews 
 
 https://github.com/jdsutton/Technical-Interview-Megarepo 
@@ -32,3 +35,5 @@ https://github.com/danialgoodwin/dev/blob/master/a---level-up/amazon-interview-c
 
 https://github.com/ElizaLo/Interview-Preparation 
 
+
+Interview question https://docs.google.com/spreadsheets/d/1GKPqmVQN98qOnML_jlW1TdTMugLb2cLhtAmey_U-QlQ/edit#gid=0 
