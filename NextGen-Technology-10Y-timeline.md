@@ -9,9 +9,28 @@
 1. Soft skill  for CXO  or leaders 
 
 
+
 ## Intro : 
 
 https://www.weforum.org/agenda/2021/10/technology-trends-top-10-mckinsey/
+
+
+
+## Cloud and AI
+
+
+Level 1 
+Introduction to Machine Learning, IIT Kharagpur [Link](https://nptel.ac.in/courses/106105152)
+
+Machine learning with Python from MIT [Link](https://www.edx.org/course/machine-learning-with-python-from-linear-models-to)
+
+
+Level 2 :
+Tensorflow with IIT Madras & Google -  [Link](https://nptel.ac.in/courses/106106213)
+
+https://nptel.ac.in/courses/106106213 
+
+
 
 
 
