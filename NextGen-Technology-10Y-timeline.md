@@ -27,11 +27,11 @@ Level 1
 
 1. Practical Data Science on the AWS Cloud Specialization [Link](https://www.mltut.com/best-coursera-courses-for-data-science/)
 
+1. Data Science: Machine Learning - Harvard [Link](https://www.edx.org/course/data-science-machine-learning)
+
 1. Introduction to Machine Learning, IIT Kharagpur [Link](https://nptel.ac.in/courses/106105152)
 
 1. Machine learning with Python from MIT [Link](https://www.edx.org/course/machine-learning-with-python-from-linear-models-to)
-
-1. Data Science: Machine Learning - Harvard [Link](https://www.edx.org/course/data-science-machine-learning)
 
 1.  Intro to chatGPT [Link](https://www.edx.org/course/introduction-to-chatgpt?webview=false&campaign=Introduction+to+ChatGPT&source=edx&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Flearn%2Fartificial-intelligence)
 
