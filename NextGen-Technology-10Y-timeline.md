@@ -17,7 +17,7 @@ https://www.weforum.org/agenda/2021/10/technology-trends-top-10-mckinsey/
 
 ## Cyber security  (Cyber resilience)
 
-1. harvard-cybersecurity  [Link] (https://www.edx.org/course/harvard-cybersecurity-online-short-course?webview=false&campaign=Cybersecurity%3A+Managing+Risk+in+the+Information+Age&source=2u&product_category=executive-education&placement_url=https%3A%2F%2Fwww.edx.org%2Fexecutive-education )
+1. harvard-cybersecurity  [Link](https://www.edx.org/course/harvard-cybersecurity-online-short-course?webview=false&campaign=Cybersecurity%3A+Managing+Risk+in+the+Information+Age&source=2u&product_category=executive-education&placement_url=https%3A%2F%2Fwww.edx.org%2Fexecutive-education )
 
 
 ## Cloud and AI
