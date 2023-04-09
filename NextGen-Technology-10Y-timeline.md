@@ -33,12 +33,16 @@ Level 1
 
 1. Machine learning with Python from MIT [Link](https://www.edx.org/course/machine-learning-with-python-from-linear-models-to)
 
+1. Applied Data Science with Python Specialization [Link](https://www.coursera.org/specializations/data-science-python#courses)
+
 1.  Intro to chatGPT [Link](https://www.edx.org/course/introduction-to-chatgpt?webview=false&campaign=Introduction+to+ChatGPT&source=edx&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Flearn%2Fartificial-intelligence)
 
 
 Level 2 :
 
 1. Tensorflow with IIT Madras & Google -  [Link](https://nptel.ac.in/courses/106106213)
+
+1. TensorFlow Developer Professional Certificate [Link](https://www.coursera.org/professional-certificates/tensorflow-in-practice#courses)
 
 1. Introduction to Machine Learning on AWS [Link](https://www.edx.org/course/introduction-to-machine-learning-on-aws?index=product&search_index=product&webview=false&campaign=Introduction+to+Machine+Learning+on+AWS&source=edX&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Flearn%2Fartificial-intelligence)
 
