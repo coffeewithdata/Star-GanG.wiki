@@ -29,6 +29,8 @@ Level 1
 
 1. Data Science: Machine Learning - Harvard [Link](https://www.edx.org/course/data-science-machine-learning)
 
+1.  Machine Learning Specialization [Link](https://www.coursera.org/specializations/machine-learning-introduction#courses)
+
 1.  AI For Everyone [Link](https://www.coursera.org/learn/ai-for-everyone#syllabus)
 
 1. Introduction to Machine Learning, IIT Kharagpur [Link](https://nptel.ac.in/courses/106105152)
