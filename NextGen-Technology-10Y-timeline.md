@@ -51,6 +51,11 @@ Level 2 :
 1. Introduction to Machine Learning on AWS [Link](https://www.edx.org/course/introduction-to-machine-learning-on-aws?index=product&search_index=product&webview=false&campaign=Introduction+to+Machine+Learning+on+AWS&source=edX&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Flearn%2Fartificial-intelligence)
 
 
+Reference : 
+
+1. Great collection summary info( cheat sheets)  about ML and DS 
+https://medium.com/machine-learning-in-practice/cheat-sheet-of-machine-learning-and-python-and-math-cheat-sheets-a4afe4e791b6 
+
 
 
 
