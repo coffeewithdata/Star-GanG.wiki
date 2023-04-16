@@ -31,6 +31,8 @@ Level 1
 
 1.  Machine Learning Specialization [Link](https://www.coursera.org/specializations/machine-learning-introduction#courses)
 
+1.  Machine learning [Link](https://www.coursera.org/learn/machine-learning#modules)
+
 1.  AI For Everyone [Link](https://www.coursera.org/learn/ai-for-everyone#syllabus)
 
 1. Introduction to Machine Learning, IIT Kharagpur [Link](https://nptel.ac.in/courses/106105152)
@@ -38,6 +40,7 @@ Level 1
 1. Machine learning with Python from MIT [Link](https://www.edx.org/course/machine-learning-with-python-from-linear-models-to)
 
 1. Applied Data Science with Python Specialization [Link](https://www.coursera.org/specializations/data-science-python#courses)
+
 
 1.  Intro to chatGPT [Link](https://www.edx.org/course/introduction-to-chatgpt?webview=false&campaign=Introduction+to+ChatGPT&source=edx&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Flearn%2Fartificial-intelligence)
 
