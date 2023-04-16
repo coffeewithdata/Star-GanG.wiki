@@ -41,6 +41,8 @@ Level 1
 
 1. Applied Data Science with Python Specialization [Link](https://www.coursera.org/specializations/data-science-python#courses)
 
+1.  Machine Learning for Data Science and Analytics [Link](https://www.edx.org/course/machine-learning-for-data-science-and-analytics?irclickid=RkmS7hVxYxyNRMsw6Tz2HwWzUkAQ3a0ZOQQJ240&utm_source=affiliate&utm_medium=Class%20Central&utm_campaign=Harvard%27s%20Computer%20Science%20for%20Python%20Programming_&utm_content=TEXT_LINK&irgwc=1)
+
 
 1.  Intro to chatGPT [Link](https://www.edx.org/course/introduction-to-chatgpt?webview=false&campaign=Introduction+to+ChatGPT&source=edx&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Flearn%2Fartificial-intelligence)
 
