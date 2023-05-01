@@ -25,6 +25,13 @@ https://www.weforum.org/agenda/2021/10/technology-trends-top-10-mckinsey/
 
 Level 1 
 
+Udemy ML couses :
+
+1.  Machine Learning, Data Science and Deep Learning with Python by FRANK  [Link](https://www.udemy.com/course/data-science-and-machine-learning-with-python-hands-on/)
+
+1. Python for Data Science and Machine Learning Bootcamp [Link](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/)
+
+
 1.  Google :https://cloud.google.com/learn/training/machinelearning-ai  [Link](https://cloud.google.com/learn/training/machinelearning-ai)
 1. Practical Data Science on the AWS Cloud Specialization [Link](https://www.coursera.org/specializations/practical-data-science?irclickid=RgGTzrVDZxyNWx8XADXEIRYFUkATv-1AuVjGz00&irgwc=1&utm_medium=partners&utm_source=impact&utm_campaign=3310965&utm_content=b2c)
 
