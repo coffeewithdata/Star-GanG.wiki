@@ -7,8 +7,8 @@ Below is the topic converted in this github
 1. System Design and Database Design
 1. Leadership principle and project documents
 1. Cloud computing ( AWS, GCP) and Big Data
- 1. NextGen Technology 10Y timeline [Link](https://github.com/coffeewithdata/Star-GanG/wiki/NextGen-Technology-10Y-timeline)
-
+1. NextGen Technology 10Y timeline [Link](https://github.com/coffeewithdata/Star-GanG/wiki/NextGen-Technology-10Y-timeline)
+1.  Machine Learning notes [Link](https://github.com/coffeewithdata/MachineLearning)
 
 # System Design and Database Design
 
