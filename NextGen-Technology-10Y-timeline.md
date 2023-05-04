@@ -34,7 +34,7 @@ Udemy ML couses :
 
 1.  Google ML with GCP  [Link](https://cloud.google.com/learn/training/machinelearning-ai)
 
-1.  Google Machine learning without GCP (not user) [Link](https://developers.google.com/machine-learning/crash-course)
+1.  Google Machine learning without GCP (not sure) [Link](https://developers.google.com/machine-learning/crash-course)
 
 1. Practical Data Science on the AWS Cloud Specialization [Link](https://www.coursera.org/specializations/practical-data-science?irclickid=RgGTzrVDZxyNWx8XADXEIRYFUkATv-1AuVjGz00&irgwc=1&utm_medium=partners&utm_source=impact&utm_campaign=3310965&utm_content=b2c)
 
