@@ -23,7 +23,7 @@
 1. Alcon -25K emp
 1.  J&J 
 1. Baxter ( east bangalore)
-1. BD ( Narth Bangalore)
+1. BD ( North Bangalore)
 1. GSK ( East Bangalore) 
 
 
