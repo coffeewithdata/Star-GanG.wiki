@@ -7,7 +7,11 @@
 1. Google 
 1. Microsoft
 1. Amazon
+1. Intel
 1. Walmart
+1. Honeywell
+1. Thomson Reuters
+
 
 
 ##  Top Healthcare company 
@@ -20,6 +24,13 @@
 1.  J&J 
 1. Baxter ( east bangalore)
 1. BD ( Narth Bangalore)
+1. GSK ( East Bangalore) 
+
+
+Top Engineering or manufacturing  company 
+
+1. Boeing
+
 
 
 
