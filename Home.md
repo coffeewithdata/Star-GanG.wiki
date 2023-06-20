@@ -36,3 +36,5 @@ https://github.com/ElizaLo/Interview-Preparation
 
 # Cloud computing ( AWS, GCP) and Big Data
 Interview question https://docs.google.com/spreadsheets/d/1GKPqmVQN98qOnML_jlW1TdTMugLb2cLhtAmey_U-QlQ/edit#gid=0 
+
+All AWS notes in one place    [Link](https://github.com/coffeewithdata/AWSCertifiedDataAnalyticsSpecialty/wiki)
